@@ -6,7 +6,7 @@ function Projects() {
         "AI-powered code documentation platform that analyzes GitHub repositories and generates structured documentation to help developers understand codebases more efficiently.",
       tech: ["Java", "Spring Boot", "React", "Gemini API"],
       github: "https://github.com/Srilakshmi-Kota/CodeAtlas",
-      demo: "#",
+      demo: "https://code-atlas-sand.vercel.app/",
     },
     {
       title: "ChatApp",
