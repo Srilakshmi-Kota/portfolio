@@ -14,7 +14,7 @@ function Projects() {
         "Real-time chat application with secure authentication and instant messaging using modern web technologies.",
       tech: ["React", "Node.js", "Express", "MongoDB", "Socket.IO"],
       github: "https://github.com/Srilakshmi-Kota/ChatApp",
-      demo: "#",
+      demo: "https://chat-app-topaz-xi-jmcwo17peb.vercel.app/",
     },
   ];
 
