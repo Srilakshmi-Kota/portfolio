@@ -42,7 +42,8 @@ function About() {
               <FaGraduationCap className="text-cyan-400 text-3xl" />
               <div>
                 <h4 className="font-bold text-xl">Education</h4>
-                <p>Integrated Mtech in Computer Science and Engineering</p>
+                <p>Integrated Mtech in Computer Science and Engineering 
+                  at Vellore Institute of Technology - Amaravathi</p>
                 
               </div>
             </div>
@@ -53,7 +54,10 @@ function About() {
               <div>
                 <h4 className="font-bold text-xl">Interests</h4>
                 <p>Java</p>
-                <p>Spring Boot • AI • React</p>
+                <p>Spring Boot • Backend Engineer • React</p>
+                <p> Artificial Intelligence & Machine Learning</p>
+                <p> Full-Stack Development </p>
+
               </div>
             </div>
 
